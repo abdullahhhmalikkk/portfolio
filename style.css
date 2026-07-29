@@ -1,0 +1,168 @@
+body {
+  background: #1B1F27;
+  color: #EDEAE3;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.hero h1 {
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 20px;
+}
+
+.hero p {
+    color: #9A9C9F;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+.hero {
+    padding: 80px 0 60px;
+}
+
+nav {
+    padding: 20px 0;
+}
+
+nav .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: #9A9C9F;
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #E8A33D;
+}
+
+.logo {
+    font-size: 15px;
+    color: #E8A33D;
+}
+
+section {
+    padding: 50px 0;
+    border-top: 1px solid #323844;
+}
+
+section h2{
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #E8A33D;
+    margin-bottom: 20px;
+}
+
+.project {
+    padding: 18px 0;
+    border-bottom: 1px solid #323844;
+}
+
+.project h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.project p {
+    color: #9A9C9F;
+    font-size: 14px;
+}
+
+.link {
+    color: #E8A33D;
+    text-decoration: underline;
+}
+
+footer {
+    padding: 30px 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: #9A9C9F;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.terminal-label {
+    font-family: 'JetBrains Mono' monospace;
+    font-size: 12px;
+    color: #9A9C9F;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #E8A33D;
+}
+
+.boot-line {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    color: #4A7C7C;
+}
+
+@keyframes typeIn {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.boot-line {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 14px;
+    color: #4A7C7C;
+    opacity: 0;
+    animation: typeIn 0.4s forwards;
+}
+
+.boot-line:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.boot-line:nth-child(3) {
+    animation-delay: 0.8s;
+}
+
+.boot-line:nth-child(4) {
+    animation-delay: 1.2s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .boot-line {
+        animation: none;
+        opacity: 1;
+    }
+}
+
